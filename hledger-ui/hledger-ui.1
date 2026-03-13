@@ -1,5 +1,5 @@
 
-.TH "HLEDGER\-UI" "1" "December 2025" "hledger-ui-1.51.99 " "hledger User Manuals"
+.TH "HLEDGER\-UI" "1" "December 2025" "hledger-ui-1.52 " "hledger User Manuals"
 
 
 
@@ -17,7 +17,7 @@ or
 .PD
 \f[CR]hledger ui [OPTS] [QUERYARGS]\f[R]
 .SH DESCRIPTION
-This manual is for hledger\[aq]s terminal interface, version 1.51.99.
+This manual is for hledger\[aq]s terminal interface, version 1.52.
 See also the hledger manual for common concepts and file formats.
 .PP
 hledger is a robust, user\-friendly, cross\-platform set of programs for
@@ -53,8 +53,8 @@ hledger\-ui provides the following options:
 Flags:
   \-w \-\-watch                watch for data and date changes and reload
                             automatically
-     \-\-theme=THEME          use this custom display theme (default,
-                            greenterm, terminal, dark)
+     \-\-theme=THEME          use this custom display theme (light,
+                            dark, terminal, greenterm)
      \-\-cash                 start in the cash accounts screen
      \-\-bs                   start in the balance sheet accounts screen
      \-\-is                   start in the income statement accounts screen
@@ -183,6 +183,7 @@ The cursor keys navigate: \f[CR]RIGHT\f[R] or \f[CR]ENTER\f[R] goes
 deeper, \f[CR]LEFT\f[R] returns to the previous screen,
 \f[CR]UP\f[R]/\f[CR]DOWN\f[R]/\f[CR]PGUP\f[R]/\f[CR]PGDN\f[R]/\f[CR]HOME\f[R]/\f[CR]END\f[R]
 move up and down through lists.
+\f[CR]J\f[R]/\f[CR]K\f[R] jump down/up 10 items at a time.
 Emacs\-style
 (\f[CR]CTRL\-p\f[R]/\f[CR]CTRL\-n\f[R]/\f[CR]CTRL\-f\f[R]/\f[CR]CTRL\-b\f[R])
 and VI\-style (\f[CR]k\f[R],\f[CR]j\f[R],\f[CR]l\f[R],\f[CR]h\f[R])
